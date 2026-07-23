@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GLADYS.T // FUTURE TESLA NUCLEAR</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Space+Mono:wght@400;700&amp;family=Inter:wght@400;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Anton:wght@100..900&amp;family=Inter:wght@100..900&amp;family=Space+Mono:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#ffb77d",
+                    "error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#6e3900",
+                    "surface-dim": "#19101c",
+                    "surface-variant": "#3c313e",
+                    "background": "#19101c",
+                    "secondary-fixed-dim": "#2ae500",
+                    "on-primary-fixed": "#320046",
+                    "on-secondary-fixed-variant": "#095300",
+                    "on-secondary-container": "#0f6d00",
+                    "surface-container-high": "#312733",
+                    "surface-bright": "#403643",
+                    "on-primary": "#520070",
+                    "on-error": "#690005",
+                    "error": "#ffb4ab",
+                    "on-tertiary-container": "#ffffff",
+                    "on-tertiary-fixed": "#2f1500",
+                    "on-surface": "#eeddee",
+                    "tertiary-fixed": "#ffdcc3",
+                    "surface-container-low": "#221824",
+                    "on-secondary-fixed": "#022100",
+                    "surface-container": "#261c28",
+                    "secondary-fixed": "#79ff5b",
+                    "on-background": "#eeddee",
+                    "secondary": "#d7ffc5",
+                    "surface-container-lowest": "#140b16",
+                    "inverse-surface": "#eeddee",
+                    "on-error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#ffb77d",
+                    "primary-fixed": "#f9d8ff",
+                    "on-secondary": "#053900",
+                    "surface": "#19101c",
+                    "primary-fixed-dim": "#ecb1ff",
+                    "primary-container": "#bf00ff",
+                    "inverse-on-surface": "#372d3a",
+                    "inverse-primary": "#9900ce",
+                    "tertiary-container": "#b46100",
+                    "outline": "#9d8ba0",
+                    "primary": "#ecb1ff",
+                    "outline-variant": "#514254",
+                    "on-primary-container": "#ffffff",
+                    "surface-tint": "#ecb1ff",
+                    "on-primary-fixed-variant": "#75009e",
+                    "on-tertiary": "#4d2600",
+                    "secondary-container": "#2ff801",
+                    "surface-container-highest": "#3c313e",
+                    "on-surface-variant": "#d5c0d7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "grid-columns": "12",
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "unit": "4px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Space Mono"],
+                    "headline-md": ["Anton"],
+                    "headline-lg": ["Anton"],
+                    "headline-lg-mobile": ["Anton"],
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "display-xl-mobile": ["Anton"],
+                    "display-xl": ["Anton"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "letterSpacing": "0.05em", "fontWeight": "400"}],
+                    "headline-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["40px", {"lineHeight": "44px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-xl-mobile": ["64px", {"lineHeight": "60px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "display-xl": ["120px", {"lineHeight": "110px", "letterSpacing": "-0.04em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #19101c;
+            background-image: 
+                linear-gradient(rgba(26, 26, 26, 0.4) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(26, 26, 26, 0.4) 1px, transparent 1px);
+            background-size: 32px 32px;
+            color: #eeddee;
+            overflow-x: hidden;
+        }
+
+        .glitch-text {
+            text-shadow: 2px 0 #bf00ff, -2px 0 #2ff801;
+            animation: glitch 3s infinite linear alternate-reverse;
+        }
+
+        @keyframes glitch {
+            0% { transform: translate(0); }
+            20% { transform: translate(-2px, 1px); }
+            40% { transform: translate(-2px, -1px); }
+            60% { transform: translate(2px, 1px); }
+            80% { transform: translate(2px, -1px); }
+            100% { transform: translate(0); }
+        }
+
+        .chrome-text {
+            background: linear-gradient(180deg, #ecb1ff 0%, #9d8ba0 50%, #ffffff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 5px rgba(236, 177, 255, 0.5));
+        }
+
+        .card-glow {
+            box-shadow: 0 0 20px rgba(236, 177, 255, 0.1);
+            border: 1px solid rgba(157, 139, 160, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .card-glow:hover {
+            box-shadow: 0 0 30px rgba(47, 248, 1, 0.2);
+            border: 1px solid #2ff801;
+            transform: translateY(-4px);
+        }
+
+        .neon-bar-fill {
+            box-shadow: 0 0 10px #2ff801;
+        }
+
+        .skew-active:active {
+            transform: skewX(-12deg);
+        }
+
+        .basketball-court-lines {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 2px solid rgba(255, 183, 125, 0.1);
+            pointer-events: none;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="font-body-md text-body-md">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-background/80 dark:bg-background/80 backdrop-blur-xl border-b border-outline-variant/30 shadow-[0_0_20px_rgba(236,177,255,0.15)] flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-full">
+<div class="font-headline-md text-headline-md tracking-tighter text-primary dark:text-primary drop-shadow-[0_0_10px_#ecb1ff]">GLADYS.T</div>
+<nav class="hidden md:flex gap-8">
+<a class="text-secondary dark:text-secondary border-b-2 border-secondary font-label-caps text-label-caps" href="#hero">HOME</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-all duration-300 font-label-caps text-label-caps" href="#about">ABOUT</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-all duration-300 font-label-caps text-label-caps" href="#skills">SYSTEMS</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-all duration-300 font-label-caps text-label-caps" href="#contact">TERMINAL</a>
+</nav>
+<button class="material-symbols-outlined text-primary scale-125" style="font-variation-settings: 'FILL' 0;">bolt</button>
+</header>
+<!-- Scoreboard Ticker (Specialty Component) -->
+<div class="fixed top-16 left-0 w-full bg-surface-container-lowest border-y border-outline-variant/20 z-40 overflow-hidden py-1">
+<div class="flex whitespace-nowrap animate-marquee">
+<div class="flex gap-12 items-center px-4">
+<span class="font-label-caps text-label-caps text-tertiary">MISSION: TESLA NUCLEAR ENGINEER</span>
+<span class="font-label-caps text-label-caps text-secondary">LOC: YOGYAKARTA, ID</span>
+<span class="font-label-caps text-label-caps text-primary">STATUS: SYSTEM_ACTIVE</span>
+<span class="font-label-caps text-label-caps text-tertiary">TEAM: SMA STELLA DUCE 1</span>
+<span class="font-label-caps text-label-caps text-secondary">SPEED: 120 FPS</span>
+</div>
+<!-- Duplicate for infinite effect -->
+<div class="flex gap-12 items-center px-4">
+<span class="font-label-caps text-label-caps text-tertiary">MISSION: TESLA NUCLEAR ENGINEER</span>
+<span class="font-label-caps text-label-caps text-secondary">LOC: YOGYAKARTA, ID</span>
+<span class="font-label-caps text-label-caps text-primary">STATUS: SYSTEM_ACTIVE</span>
+<span class="font-label-caps text-label-caps text-tertiary">TEAM: SMA STELLA DUCE 1</span>
+<span class="font-label-caps text-label-caps text-secondary">SPEED: 120 FPS</span>
+</div>
+</div>
+</div>
+<style>
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            animation: marquee 20s linear infinite;
+        }
+    </style>
+<main class="pt-32">
+<!-- 1. Hero Section -->
+<section class="relative min-h-[795px] flex flex-col items-center justify-center px-margin-mobile md:px-margin-desktop overflow-hidden" id="hero">
+<div class="absolute inset-0 opacity-20 pointer-events-none">
+
+</div>
+<div class="z-10 text-center flex flex-col items-center gap-6">
+<h1 class="font-display-xl-mobile md:font-display-xl text-display-xl-mobile md:text-display-xl chrome-text glitch-text leading-tight tracking-tighter">
+                    GLADYS TUNDUGI
+                </h1>
+<div class="relative w-full max-w-md aspect-[4/5] bg-surface-container rounded-lg overflow-hidden border-2 border-primary/30 group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A portrait of a young, confident Indonesian woman named Gladys Tundugi wearing oversized Y2K street style clothing, including a metallic silver jacket and a basketball cap. She is standing against a backdrop of a neon-lit urban basketball court in Yogyakarta. The lighting is dramatic, with purple and green neon reflections on her skin and metallic clothes. The overall aesthetic is gritty, high-contrast, and futuristic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcRdSkoO9Al_0xwHBWcltS69J-lJqG1h0YsR7gt00Ysqakd-3vqdv_WCo4I1aNUSKqbTXZ4PKtcYhygNNBOYJMn5Ty0B0vjyU1HEzcmuTMgkD9z7SZ0QBrKqIxcbBfK3vwMbexbMeZ187JkJeYzfHd38FOPnS8d3f39T90u55BowrWLgIAf7N_3lwPDZ62w8lEP-MJTKvFRixv2KmohI6CaLeI8vhKEN_EyMgWrNIHBGDZwpK6I1ocAIqXX-9rwPZkn56eWfKmQOk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<span class="bg-secondary text-on-secondary px-3 py-1 font-label-caps text-label-caps inline-block mb-2">#01_GENESIS</span>
+<p class="font-headline-md text-headline-md text-primary leading-none">THE CORE PILOT</p>
+</div>
+</div>
+<div class="mt-8 flex flex-col items-center gap-4 max-w-2xl">
+<h2 class="font-headline-md text-headline-md text-tertiary">Nuclear Engineer @ Tesla (Future)</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant italic">
+                        "From Yogyakarta streets to Tesla labs – building the future one line of code at a time."
+                    </p>
+<div class="flex gap-4 mt-4">
+<button class="bg-primary text-on-primary px-8 py-3 font-label-caps text-label-caps hover:skew-x-[-12deg] transition-transform flex items-center gap-2">
+<span class="material-symbols-outlined">bolt</span> INITIATE PROJECT
+                        </button>
+<button class="border-2 border-secondary text-secondary px-8 py-3 font-label-caps text-label-caps hover:bg-secondary hover:text-on-secondary transition-all">
+                            SYSTEM_LOGS
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. About & 3. Journey (Bento Grid) -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop" id="about">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- About Card -->
+<div class="md:col-span-8 p-8 bg-surface-container-low card-glow relative overflow-hidden flex flex-col justify-between">
+<div class="basketball-court-lines"></div>
+<div>
+<span class="text-tertiary font-label-caps text-label-caps mb-4 block">01 // IDENTITY</span>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mb-6">SMA REALITY × TESLA DREAMS</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                            Currently grinding at SMA Stella Duce 1 Yogyakarta. While others see a high school student, I see a future propulsion systems engineer. I'm blending the discipline of elite basketball with the precision of nuclear physics.
+                        </p>
+</div>
+<div class="mt-12 flex gap-8">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-secondary">99%</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">AMBITION_LOAD</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-secondary">001</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">RANK_LOCAL</span>
+</div>
+</div>
+</div>
+<!-- Education Highlight -->
+<div class="md:col-span-4 p-8 bg-surface-container-highest card-glow border-tertiary/20 flex flex-col gap-6">
+<span class="text-secondary font-label-caps text-label-caps">02 // ACADEMIA</span>
+<div class="h-48 bg-background relative overflow-hidden rounded border border-outline-variant/30">
+<img class="w-full h-full object-cover grayscale brightness-50" data-alt="A stylized aerial photograph of Yogyakarta city streets at night, with long exposure light trails from motorcycles forming glowing streaks of orange and white. The composition uses the rule of thirds, focusing on a historic landmark visible in the distance. The overall image has a heavy dark-mode aesthetic with high contrast and digital noise grain for a retro-tech look." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHSnpzmDXVXJ_JyMk1HQ8AvEhfTZmCQnobLaSiA1zMiZZGhMqrTch1hFUuAx2eEGeSN5yz50FC2XWqRTMbUNQ7jgolTExnR95Ra6nLlV1hI6HXingR_Xu7HXI2ccgU7M6_zKV2YRsoRQWM5LM5qQ-XSyOePtVnd3WSC7yRYaFjLz0d2j0kU6NrfN6oDDviLSg9uR0XSwef9cqwfqtacHwuyJsVYQD-Qz91R1ZblUJjDFYYaOtZf4kODP7ZTaOt8APUEXlruJljEfo"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="font-headline-md text-headline-md text-on-surface tracking-widest bg-background/60 px-4 py-2">STEDUCE 1</span>
+</div>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-primary">SMA STELLA DUCE 1</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Developing core logical foundations and high-pressure performance protocols in Yogyakarta's premier institute.</p>
+</div>
+</div>
+<!-- Skills Section -->
+<div class="md:col-span-12 grid grid-cols-1 md:grid-cols-3 gap-gutter mt-gutter" id="skills">
+<!-- Tech Skills -->
+<div class="p-8 bg-surface-container-high border border-outline-variant/20 card-glow">
+<h5 class="font-headline-md text-headline-md text-primary mb-8">CORE_SYSTEMS</h5>
+<div class="space-y-6">
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label-caps text-label-caps">HTML/JSX</span>
+<span class="font-label-caps text-label-caps text-secondary">85%</span>
+</div>
+<div class="w-full h-2 bg-background border border-outline-variant/30 overflow-hidden">
+<div class="h-full bg-secondary neon-bar-fill w-[85%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label-caps text-label-caps">CSS/TAILWIND</span>
+<span class="font-label-caps text-label-caps text-secondary">92%</span>
+</div>
+<div class="w-full h-2 bg-background border border-outline-variant/30 overflow-hidden">
+<div class="h-full bg-secondary neon-bar-fill w-[92%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Soft Skills -->
+<div class="p-8 bg-surface-container-high border border-outline-variant/20 card-glow md:col-span-2 flex flex-col md:flex-row gap-8">
+<div class="flex-1">
+<h5 class="font-headline-md text-headline-md text-tertiary mb-6">NEURAL_TRAITS</h5>
+<ul class="space-y-4">
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary">sports_basketball</span>
+<span class="font-body-lg text-body-lg">Street-smart problem solving</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary">groups</span>
+<span class="font-body-lg text-body-lg">Basketball team spirit (Team MVP)</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary">precision_manufacturing</span>
+<span class="font-body-lg text-body-lg">High-velocity iteration loop</span>
+</li>
+</ul>
+</div>
+<div class="w-full md:w-48 aspect-square relative bg-background border-2 border-primary/20 flex items-center justify-center">
+
+<div class="absolute bottom-2 font-label-caps text-[10px] text-outline">PHYSICS_ENGINE_V1.0</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Showcase Slider -->
+<section class="py-24 bg-surface-container-lowest">
+<div class="px-margin-mobile md:px-margin-desktop mb-12">
+<span class="text-primary font-label-caps text-label-caps">03 // HIGHLIGHTS</span>
+<h3 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg">PROJECT_LOGS</h3>
+</div>
+<div class="flex overflow-x-auto no-scrollbar gap-gutter px-margin-mobile md:px-margin-desktop pb-12">
+<!-- Card 01 -->
+<div class="min-w-[300px] md:min-w-[400px] bg-background border-2 border-secondary/20 p-6 flex flex-col gap-6 group hover:border-secondary transition-colors shrink-0">
+<div class="flex justify-between items-start">
+<span class="font-display-xl-mobile text-display-xl-mobile text-secondary/30 group-hover:text-secondary transition-colors">#01</span>
+<div class="bg-secondary/10 border border-secondary text-secondary px-2 py-1 font-label-caps text-[10px]">ALPHA_VER</div>
+</div>
+<div class="aspect-video bg-surface-container-high overflow-hidden relative">
+<img class="w-full h-full object-cover mix-blend-screen opacity-60" data-alt="A technical blueprint or schematic drawing of a futuristic energy reactor, presented with glowing neon lines on a dark digital background. The image style is inspired by late 90s cyberpunk interfaces, featuring small data widgets, coordinate grids, and Japanese kanji characters for 'Nuclear' and 'Future' in the corners. The palette is dominated by deep indigo, electric purple, and vibrant green." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpdX_BsyyK0ekdS0OHjEXNSsNPmjLJMDz4NrXR4eYcN-7DT4bcEMEbQrWy5KhxClWCCIoJ2ZZG2Z4oYuISyYfDaxOMoyoDJby7HZg0g8xkvGPw8cd69WWwET3nsKsRixXyis4OT9JzdtWghQql7ly-Cp2a7PVdsrfk9vHmAdwWyOW-tEScaDgQCE11Rv-UVnC2j0GD5iZvP6Hz6r89Z48Le1ZYkvRQqxxjUWn-I80NRH2paCc0bO7K5Xu4xtI0tQWG16GKTXMQElI"/>
+</div>
+<div>
+<h6 class="font-headline-md text-headline-md text-on-surface mb-2">THERMAL_REACTION_UI</h6>
+<p class="font-body-md text-body-md text-on-surface-variant">A dashboard interface designed for monitoring imaginary nuclear fission processes. Built with raw CSS grids.</p>
+</div>
+<button class="mt-auto w-full border border-outline text-on-surface-variant py-2 font-label-caps text-label-caps hover:bg-on-surface hover:text-background transition-all">VIEW_ENTRY</button>
+</div>
+<!-- Card 02 -->
+<div class="min-w-[300px] md:min-w-[400px] bg-background border-2 border-primary/20 p-6 flex flex-col gap-6 group hover:border-primary transition-colors shrink-0">
+<div class="flex justify-between items-start">
+<span class="font-display-xl-mobile text-display-xl-mobile text-primary/30 group-hover:text-primary transition-colors">#02</span>
+<div class="bg-primary/10 border border-primary text-primary px-2 py-1 font-label-caps text-[10px]">BETA_STAGE</div>
+</div>
+<div class="aspect-video bg-surface-container-high overflow-hidden relative">
+<img class="w-full h-full object-cover mix-blend-lighten opacity-60" data-alt="A high-fashion street photography shot of a basketball hanging in a chain-link net against a sunset sky. The scene is filtered with a Y2K aesthetic, featuring chromatic aberration and a heavy grain. The basketball is metallic orange and glows as if infused with energy. The background is a sprawling urban cityscape with skyscrapers reflecting the dying light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNt5t929rZdf3YjaLvOS24xJRu18mPW4ZULAvBd4zumnRPCLowVD3V5R2Dezqep8FN2PG9EJvi_iv5CeqDDscuTNWnf72OokUgB_XmFLpNkIQw65sscKZVYCb9Gao_qyXew3jVPIszxyUw3sJKZLLM9JPfkfbliYIrNM2A9pZ9ZsJMlzY2PoBMmjOF3S8AlbLvK_Wn4qfAoBBXNaLIeo9Osd2YXiyCrhpFjpTDT1aotq3VTWLO4gmWKBZTcgHjs6XbfAz_BdoqL98"/>
+</div>
+<div>
+<h6 class="font-headline-md text-headline-md text-on-surface mb-2">COURT_KINETICS</h6>
+<p class="font-body-md text-body-md text-on-surface-variant">Motion design study capturing the physics of a basketball in flight using only SVG animations.</p>
+</div>
+<button class="mt-auto w-full border border-outline text-on-surface-variant py-2 font-label-caps text-label-caps hover:bg-on-surface hover:text-background transition-all">VIEW_ENTRY</button>
+</div>
+<!-- Card 03 -->
+<div class="min-w-[300px] md:min-w-[400px] bg-background border-2 border-tertiary/20 p-6 flex flex-col gap-6 group hover:border-tertiary transition-colors shrink-0">
+<div class="flex justify-between items-start">
+<span class="font-display-xl-mobile text-display-xl-mobile text-tertiary/30 group-hover:text-tertiary transition-colors">#03</span>
+<div class="bg-tertiary/10 border border-tertiary text-tertiary px-2 py-1 font-label-caps text-[10px]">STABLE_BUILD</div>
+</div>
+<div class="aspect-video bg-surface-container-high overflow-hidden relative">
+<img class="w-full h-full object-cover mix-blend-overlay opacity-60" data-alt="A clean, minimalist workspace view from a top-down perspective. On a matte black desk sits a glowing mechanical keyboard with purple backlighting and a laptop screen displaying complex lines of code in a terminal window. Next to the laptop is a small scale model of a Tesla Cybertruck and a printed technical manual for nuclear engineering. The atmosphere is focused and professional, set in a dimly lit room." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYg1adQNup86NpFjS9cVXgh_ZYT9oFG6bllT_EBibG1AYdK4KwREblkP5BrTlCI4VmmELihzXKn1QpgJcex5R_I18eGXyPURhWK7h2crGjBdw1TwEqiGtIYxsGfalrtwLX7YjidYW1iZ5km6qv2OXc_OZBeh2eqhjcrzmaYuHsUxPYib0kIxcNOdQlxpF3r1krG3wvr1LM5Qa1fLywT6zR-9XZLfM3RE5rCAAWrWbJTOacC748Qhljp5yC6QT4iYPHgW2MPtVZjLg"/>
+</div>
+<div>
+<h6 class="font-headline-md text-headline-md text-on-surface mb-2">STEDUCE_NETWORK</h6>
+<p class="font-body-md text-body-md text-on-surface-variant">Internal peer-to-peer sharing portal concept for STEM students in Stella Duce 1.</p>
+</div>
+<button class="mt-auto w-full border border-outline text-on-surface-variant py-2 font-label-caps text-label-caps hover:bg-on-surface hover:text-background transition-all">VIEW_ENTRY</button>
+</div>
+</div>
+</section>
+<!-- 6. Contact & Quote -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface-container-low border-t border-outline-variant/30" id="contact">
+<div class="max-w-4xl mx-auto flex flex-col md:flex-row gap-16">
+<div class="flex-1">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mb-8 tracking-tighter">ESTABLISH CONNECTION</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12">
+                        Interested in fusion, future tech, or a 1v1 on the court? Drop a packet into my terminal.
+                    </p>
+<form class="space-y-8">
+<div class="relative">
+<label class="font-label-caps text-[10px] text-secondary absolute -top-4 left-0">SENDER_ID</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-3 focus:outline-none focus:border-secondary transition-colors font-body-md placeholder:text-outline-variant/50" placeholder="YOUR_NAME" type="text"/>
+</div>
+<div class="relative">
+<label class="font-label-caps text-[10px] text-secondary absolute -top-4 left-0">COMMS_CHANNEL</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-3 focus:outline-none focus:border-secondary transition-colors font-body-md placeholder:text-outline-variant/50" placeholder="EMAIL_ADDRESS" type="email"/>
+</div>
+<div class="relative">
+<label class="font-label-caps text-[10px] text-secondary absolute -top-4 left-0">TRANSMISSION</label>
+<textarea class="w-full bg-transparent border-b-2 border-outline-variant py-3 focus:outline-none focus:border-secondary transition-colors font-body-md placeholder:text-outline-variant/50 resize-none" placeholder="MESSAGE_CONTENT" rows="4"></textarea>
+</div>
+<button class="bg-secondary text-on-secondary w-full py-4 font-headline-md text-headline-md tracking-widest skew-active hover:shadow-[0_0_20px_#2ff801]">SEND_SIGNAL</button>
+</form>
+</div>
+<div class="w-full md:w-80 flex flex-col justify-center">
+<div class="p-8 border-2 border-tertiary border-dashed text-center">
+<span class="material-symbols-outlined text-tertiary scale-[3] mb-8" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<p class="font-headline-md text-headline-md text-tertiary italic leading-tight">
+                            "Built with passion &amp; pure HTML &amp; CSS"
+                        </p>
+<div class="mt-8 pt-8 border-t border-tertiary/20">
+<span class="font-label-caps text-label-caps text-on-surface-variant tracking-[0.3em]">GLADYS TUNDUGI © 2024</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest w-full py-16 px-margin-mobile md:px-margin-desktop border-t border-outline-variant/50 flex flex-col md:flex-row justify-between items-center gap-gutter">
+<div class="font-headline-md text-headline-md text-secondary dark:text-secondary">GLADYS.T</div>
+<div class="flex flex-col items-center md:items-end gap-4">
+<div class="flex gap-8 font-label-caps text-label-caps text-tertiary">
+<a class="hover:text-secondary dark:hover:text-secondary hover:translate-x-1 transition-all italic" href="#">INSTAGRAM</a>
+<a class="hover:text-secondary dark:hover:text-secondary hover:translate-x-1 transition-all italic" href="#">LINKEDIN</a>
+<a class="hover:text-secondary dark:hover:text-secondary hover:translate-x-1 transition-all italic" href="#">X</a>
+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant">
+                ©2024 GLADYS TUNDUGI // FUTURE TESLA NUCLEAR
+            </div>
+</div>
+</footer>
+<!-- Bottom Nav Bar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-background/90 backdrop-blur-lg border-t border-outline-variant/30 z-50 flex justify-around items-center py-4 px-6">
+<a class="flex flex-col items-center gap-1 text-primary" href="#hero">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-caps text-[10px]">CORE</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#about">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-caps text-[10px]">IDENT</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#skills">
+<span class="material-symbols-outlined">terminal</span>
+<span class="font-label-caps text-[10px]">SYS</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#contact">
+<span class="material-symbols-outlined">alternate_email</span>
+<span class="font-label-caps text-[10px]">LINK</span>
+</a>
+</nav>
+<script>
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Interactive hover effect for bento cards
+        const cards = document.querySelectorAll('.card-glow');
+        cards.forEach(card => {
+            card.addEventListener('mousemove', e => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+    </script>
+</body></html>
